@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\alumnos\\desktop\\fps\\intermediate\\build\\win64\\unrealeditor\\inc\\fpswarcos\\uht\\fpswarcos.init.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\alumnos\\desktop\\fps\\intermediate\\build\\win64\\x64\\fpswarcoseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\alumnos\\desktop\\fps\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\fpswarcos\\definitions.fpswarcos.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

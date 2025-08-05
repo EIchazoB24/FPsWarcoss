@@ -1,0 +1,17 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\alumnos\\desktop\\fps\\source\\fpswarcos\\poolingobject.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\alumnos\\desktop\\fps\\intermediate\\build\\win64\\x64\\fpswarcoseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\alumnos\\desktop\\fps\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\fpswarcos\\definitions.fpswarcos.h",
+            "c:\\users\\alumnos\\desktop\\fps\\source\\fpswarcos\\poolingobject.h",
+            "c:\\users\\alumnos\\desktop\\fps\\source\\fpswarcos\\poolactor.h",
+            "c:\\users\\alumnos\\desktop\\fps\\intermediate\\build\\win64\\unrealeditor\\inc\\fpswarcos\\uht\\poolactor.generated.h",
+            "c:\\users\\alumnos\\desktop\\fps\\intermediate\\build\\win64\\unrealeditor\\inc\\fpswarcos\\uht\\poolingobject.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
